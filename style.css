@@ -1,0 +1,13 @@
+.title img {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.content {
+    font-style: italic;
+    font-size: .75rem;
+    border: 1px solid #eee;
+}
+
+
+

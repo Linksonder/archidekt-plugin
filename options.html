@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EDHREC Extension Options</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    label, input, button { display: block; margin-top: 10px; }
+    ul { list-style-type: none; padding: 0; }
+    li { margin: 5px 0; }
+  </style>
+</head>
+<body>
+  <h1>EDHREC Extension Options</h1>
+  <label for="collectionName">Collection Name:</label>
+  <input type="text" id="collectionName" placeholder="Collection Name" />
+  <label for="collectionID">Collection ID:</label>
+  <input type="text" id="collectionID" placeholder="Collection ID" />
+  <button id="addCollection">Add Collection</button>
+  <h2>Collections</h2>
+  <ul id="collectionList"></ul>
+  <script src="options.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "EDHREC Hello World",
+  "version": "1.0",
+  "description": "Shows a Hello World DIV on edhrec.com",
+  "permissions": ["activeTab", "storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://edhrec.com/*", "*://*.edhrec.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
